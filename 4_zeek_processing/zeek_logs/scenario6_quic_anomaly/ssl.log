@@ -1,0 +1,9 @@
+#separator \x09
+#set_separator ,
+#empty_field (empty)
+#unset_field -
+#path ssl
+#open 2026-04-05-13-07-31
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cipher	curve	server_name	resumed	last_alert	next_protocol	established	ssl_history	cert_chain_fuids	client_cert_chain_fuids	subject	issuer	ja3	ja3s	ja4
+#types	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string
+#close 2026-04-05-13-07-31

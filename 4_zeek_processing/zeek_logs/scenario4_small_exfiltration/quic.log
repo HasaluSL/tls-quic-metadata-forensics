@@ -1,0 +1,9 @@
+#separator \x09
+#set_separator ,
+#empty_field (empty)
+#unset_field -
+#path quic
+#open 2026-04-05-13-07-31
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	cid_len	client_initial_dcid	server_scid	alpn	resumed	ja4q
+#types	string	string	string	string	string	string	string	string	string	string	string	string	string
+#close 2026-04-05-13-07-31
